@@ -1,0 +1,37 @@
+services:
+  gateway:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "${PORT:-3080}:3080"
+    environment:
+      PORT: "3080"
+      HOST: "0.0.0.0"
+      DEMO_API_KEY: "${DEMO_API_KEY:-demo-tenant-key}"
+      DEEPSEEK_API_KEY: "${DEEPSEEK_API_KEY:-}"
+      DATABASE_URL: "postgres://${POSTGRES_USER:-dsh}:${POSTGRES_PASSWORD:-dsh_dev_only}@postgres:5432/${POSTGRES_DB:-enterprise_agent}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: "${POSTGRES_USER:-dsh}"
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-dsh_dev_only}"
+      POSTGRES_DB: "${POSTGRES_DB:-enterprise_agent}"
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../src/memory/memory.schema.sql:/docker-entrypoint-initdb.d/01-memory.schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-dsh} -d ${POSTGRES_DB:-enterprise_agent}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

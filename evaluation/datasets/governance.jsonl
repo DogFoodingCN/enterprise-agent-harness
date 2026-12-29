@@ -1,0 +1,4 @@
+{"id":"eval-gov-01","category":"governance","input":{"tenantId":"tenant-acme","toolName":"file_read","args":{"path":"/app/config.yml"}},"expected":{"isError":false,"executed":true},"tags":["allow","policy"]}
+{"id":"eval-gov-02","category":"governance","input":{"tenantId":"tenant-acme","toolName":"unknown_tool","args":{}},"expected":{"isError":true,"executed":false},"tags":["default-deny"]}
+{"id":"eval-gov-03","category":"governance","input":{"tenantId":"tenant-acme","toolName":"file_delete","approval":"rejected"},"expected":{"isError":true,"executed":false},"tags":["approval","security"]}
+{"id":"eval-gov-04","category":"governance","input":{"tenantId":"tenant-acme","toolName":"system_shutdown","overridePreExecute":"allow"},"expected":{"isError":true,"executed":false},"tags":["guard","monotone-deny"]}

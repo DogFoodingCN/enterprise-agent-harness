@@ -1,0 +1,10 @@
+{"id":"eval-gw-01","category":"gateway","input":{"endpoint":"/health"},"expected":{"status":200},"tags":["gateway","health"]}
+{"id":"eval-gw-02","category":"gateway","input":{"endpoint":"/api/v1/tasks","apiKey":null},"expected":{"status":401},"tags":["gateway","auth"]}
+{"id":"eval-gw-03","category":"gateway","input":{"idempotencyKey":"k-1","repeat":2},"expected":{"deduplicated":true},"tags":["gateway","idempotency"]}
+{"id":"eval-gw-04","category":"gateway","input":{"ownerTenant":"tenant-A","readerTenant":"tenant-B"},"expected":{"status":404},"tags":["gateway","multi-tenant"]}
+{"id":"eval-gw-05","category":"gateway","input":{"action":"cancel"},"expected":{"status":"cancelled"},"tags":["gateway","cancellation"]}
+{"id":"eval-opt-01","category":"optimization","input":{"tenants":20,"memoriesPerTenant":50,"repeatQuery":2},"expected":{"cacheHit":true},"tags":["optimization","memory-cache"]}
+{"id":"eval-opt-02","category":"optimization","input":{"writeAfterCache":true},"expected":{"staleRead":false},"tags":["optimization","cache-invalidation"]}
+{"id":"eval-opt-03","category":"optimization","input":{"repeatedLogLines":100},"expected":{"collapsed":true},"tags":["optimization","context-pruning"]}
+{"id":"eval-opt-04","category":"optimization","input":{"chars":10000,"maxChars":800},"expected":{"preservesHeadAndTail":true},"tags":["optimization","token-saving"]}
+{"id":"eval-opt-05","category":"optimization","input":{"model":"deepseek-chat","cachedRatio":0.8},"expected":{"cheaperThanUncached":true},"tags":["optimization","kv-cache"]}

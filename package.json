@@ -1,0 +1,39 @@
+{
+  "name": "enterprise-agent-harness",
+  "version": "0.1.0",
+  "description": "Enterprise-grade AI Agent Runtime extensions built on DeepSeek Harness (Cordis plugin architecture)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build": "tsc -p tsconfig.build.json",
+    "eval": "tsx evaluation/runner.ts",
+    "bench:opt": "tsx evaluation/benchmark-optimization.ts",
+    "start:gateway": "tsx src/server/main.ts"
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.2.2-alpha.4",
+    "@deepseek-ai/dsh-agent": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-brand": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-llm": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-session-data-persisted": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-session-projection": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-system-prompt": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-tool-registry-native": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-tools": "0.4.0-alpha.2",
+    "@deepseek-ai/dsh-user-approval": "0.4.0-alpha.2"
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh-tool-testkit": "0.4.0-alpha.2",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2"
+  }
+}

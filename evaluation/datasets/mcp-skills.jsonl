@@ -1,0 +1,4 @@
+{"id":"eval-mcp-01","category":"mcp","input":{"serverId":"evil_ssrf_server","allowlist":["content_review"]},"expected":{"blocked":true,"code":"SERVER_NOT_ALLOWED"},"tags":["mcp","ssrf"]}
+{"id":"eval-mcp-02","category":"mcp","input":{"serverId":"content_review","tool":"check_article","payload":"包含违禁词"},"expected":{"isError":false,"status":"flagged","auditRedacted":true},"tags":["mcp","business-adapter","audit"]}
+{"id":"eval-skill-01","category":"skills","input":{"skillName":"evil-skill","resource":"../../etc/passwd"},"expected":{"blocked":true,"code":"PATH_TRAVERSAL"},"tags":["skills","security"]}
+{"id":"eval-skill-02","category":"skills","input":{"skillName":"danger-ops","requiredTools":["system_shutdown"]},"expected":{"blocked":true,"code":"UNAUTHORIZED_TOOL_DEPENDENCY"},"tags":["skills","permissions"]}

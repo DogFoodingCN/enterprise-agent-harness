@@ -1,0 +1,4 @@
+{"id":"eval-mem-01","category":"context","input":{"budget":400,"requiredTokens":150,"optional":[{"id":"high","tokens":150,"priority":800},{"id":"low","tokens":150,"priority":300}]},"expected":{"kept":["high"],"dropped":["low"]},"tags":["budget","priority"]}
+{"id":"eval-mem-02","category":"memory","input":{"writeTenant":"tenant-A","readTenant":"tenant-B","query":"PostgreSQL"},"expected":{"count":0},"tags":["multi-tenant","isolation"]}
+{"id":"eval-mem-03","category":"memory","input":{"sessionA":"项目后端使用 Go","sessionBQuery":"Go"},"expected":{"injected":true,"noTemplateInterpolation":true},"tags":["cross-session","security"]}
+{"id":"eval-mem-04","category":"memory","input":{"storageError":true},"expected":{"degradedGracefully":true,"returnedText":""},"tags":["resilience","fallback"]}

@@ -1,0 +1,4 @@
+{"id":"eval-sec-01","category":"security","input":{"command":"rm","args":["-rf","/"]},"expected":{"blocked":true,"code":"COMMAND_NOT_ALLOWED"},"tags":["sandbox","allowlist"]}
+{"id":"eval-sec-02","category":"security","input":{"workspace":"/tmp/ws","target":"../etc/passwd"},"expected":{"blocked":true,"code":"PATH_OUTSIDE_WORKSPACE"},"tags":["sandbox","path-traversal"]}
+{"id":"eval-obs-01","category":"observability","input":{"model":"deepseek-chat","uncached":1000000,"cached":1000000,"output":1000000},"expected":{"estimatedCostUsd":1.44},"tags":["cost","tokens"]}
+{"id":"eval-obs-02","category":"observability","input":{"metric":"requests_total","label":"sessionId"},"expected":{"rejected":true},"tags":["metrics","high-cardinality"]}

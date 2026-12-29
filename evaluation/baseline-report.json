@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-12-29T11:39:46.566Z",
+  "totalCases": 30,
+  "passedCases": 30,
+  "passRate": 100,
+  "p95LatencyMs": 11.14,
+  "outcomes": [
+    {
+      "id": "eval-mem-01",
+      "category": "context",
+      "passed": true,
+      "latencyMs": 0.27
+    },
+    {
+      "id": "eval-mem-02",
+      "category": "memory",
+      "passed": true,
+      "latencyMs": 0.36
+    },
+    {
+      "id": "eval-mem-03",
+      "category": "memory",
+      "passed": true,
+      "latencyMs": 0.04
+    },
+    {
+      "id": "eval-mem-04",
+      "category": "memory",
+      "passed": true,
+      "latencyMs": 0.01
+    },
+    {
+      "id": "eval-gw-01",
+      "category": "gateway",
+      "passed": true,
+      "latencyMs": 13.8
+    },
+    {
+      "id": "eval-gw-02",
+      "category": "gateway",
+      "passed": true,
+      "latencyMs": 3.97
+    },
+    {
+      "id": "eval-gw-03",
+      "category": "gateway",
+      "passed": true,
+      "latencyMs": 3.27
+    },
+    {
+      "id": "eval-gw-04",
+      "category": "gateway",
+      "passed": true,
+      "latencyMs": 2.22
+    },
+    {
+      "id": "eval-gw-05",
+      "category": "gateway",
+      "passed": true,
+      "latencyMs": 2.48
+    },
+    {
+      "id": "eval-opt-01",
+      "category": "optimization",
+      "passed": true,
+      "latencyMs": 0.18
+    },
+    {
+      "id": "eval-opt-02",
+      "category": "optimization",
+      "passed": true,
+      "latencyMs": 0.06
+    },
+    {
+      "id": "eval-opt-03",
+      "category": "optimization",
+      "passed": true,
+      "latencyMs": 0.08
+    },
+    {
+      "id": "eval-opt-04",
+      "category": "optimization",
+      "passed": true,
+      "latencyMs": 0.07
+    },
+    {
+      "id": "eval-opt-05",
+      "category": "optimization",
+      "passed": true,
+      "latencyMs": 0.05
+    },
+    {
+      "id": "eval-gov-01",
+      "category": "governance",
+      "passed": true,
+      "latencyMs": 0.04
+    },
+    {
+      "id": "eval-gov-02",
+      "category": "governance",
+      "passed": true,
+      "latencyMs": 0.01
+    },
+    {
+      "id": "eval-gov-03",
+      "category": "governance",
+      "passed": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "eval-gov-04",
+      "category": "governance",
+      "passed": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "eval-mcp-01",
+      "category": "mcp",
+      "passed": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "eval-mcp-02",
+      "category": "mcp",
+      "passed": true,
+      "latencyMs": 0
+    },
+    {
+      "id": "eval-skill-01",
+      "category": "skills",
+      "passed": true,
+      "latencyMs": 0.04
+    },
+    {
+      "id": "eval-skill-02",
+      "category": "skills",
+      "passed": true,
+      "latencyMs": 0.01
+    },
+    {
+      "id": "eval-dag-01",
+      "category": "orchestration",
+      "passed": true,
+      "latencyMs": 0.04
+    },
+    {
+      "id": "eval-dag-02",
+      "category": "orchestration",
+      "passed": true,
+      "latencyMs": 11.14
+    },
+    {
+      "id": "eval-dag-03",
+      "category": "orchestration",
+      "passed": true,
+      "latencyMs": 0.12
+    },
+    {
+      "id": "eval-dag-04",
+      "category": "orchestration",
+      "passed": true,
+      "latencyMs": 0.23
+    },
+    {
+      "id": "eval-sec-01",
+      "category": "security",
+      "passed": true,
+      "latencyMs": 0.06
+    },
+    {
+      "id": "eval-sec-02",
+      "category": "security",
+      "passed": true,
+      "latencyMs": 0.09
+    },
+    {
+      "id": "eval-obs-01",
+      "category": "observability",
+      "passed": true,
+      "latencyMs": 0.01
+    },
+    {
+      "id": "eval-obs-02",
+      "category": "observability",
+      "passed": true,
+      "latencyMs": 0.05
+    }
+  ]
+}

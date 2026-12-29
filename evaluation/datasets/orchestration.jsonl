@@ -1,0 +1,4 @@
+{"id":"eval-dag-01","category":"orchestration","input":{"tasks":["A->B","B->A"]},"expected":{"blocked":true,"code":"CYCLE_DETECTED"},"tags":["dag","validation"]}
+{"id":"eval-dag-02","category":"orchestration","input":{"parallelTasks":4,"maxGlobalConcurrency":2},"expected":{"maxObservedConcurrency":2,"allSucceeded":true},"tags":["concurrency","scheduler"]}
+{"id":"eval-dag-03","category":"orchestration","input":{"task":"create_ticket","idempotent":false,"error":"TIMEOUT","maxRetries":3},"expected":{"attempts":1,"status":"failed"},"tags":["idempotency","safety"]}
+{"id":"eval-dag-04","category":"orchestration","input":{"workflow":"research->coding->review","crashOn":"coding","resume":true},"expected":{"skippedSucceeded":["research"],"finalStatus":"succeeded"},"tags":["checkpoint","recovery"]}

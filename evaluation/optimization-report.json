@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-29T11:39:46.933Z",
+  "optimization1_memoryRetrieval": {
+    "datasetSize": 5000,
+    "queries": 200,
+    "baselineAvgMs": 0.107,
+    "baselineP95Ms": 0.152,
+    "optimizedAvgMs": 0.007,
+    "optimizedP95Ms": 0.006,
+    "p95SpeedupFactor": 25.3,
+    "cacheHits": 190,
+    "cacheMisses": 10
+  },
+  "optimization2_toolOutputPruning": {
+    "rawChars": 19146,
+    "prunedChars": 1247,
+    "tokensBefore": 9573,
+    "tokensAfter": 624,
+    "tokenReductionPct": 93.5,
+    "estimatedUsdPer1kCallsBefore": 2.58471,
+    "estimatedUsdPer1kCallsAfter": 0.16848
+  }
+}
